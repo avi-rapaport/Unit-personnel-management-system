@@ -1,0 +1,20 @@
+2026-06-03 09:45:03,302 | INFO |  get_soldier_by_id | login for get soldier, id: 1 | 18
+2026-06-03 09:45:03,302 | WARNING |  load_from_json | soldier list is empty! | 15
+2026-06-03 09:54:47,527 | INFO |  get_soldier_by_id | login for get soldier, id: 12 | 18
+2026-06-03 09:54:47,527 | ERROR |  load_from_json | json file is empty! Resetting to [] | 21
+2026-06-03 11:41:18,758 | INFO |  get_all_soldiers | login for get all soldiers | 21
+2026-06-03 11:41:18,759 | WARNING |  except_json_error | Failed to decode JSON from client. Error: Expecting value at line 1 | 13
+2026-06-03 11:42:00,561 | INFO |  get_all_soldiers | login for get all soldiers | 21
+2026-06-03 11:42:00,562 | WARNING |  load_from_json | soldier list is empty! | 16
+2026-06-03 11:59:44,399 | INFO |  add_new_soldier | login for add new soldier, id: 213292980 | 34
+2026-06-03 11:59:44,399 | WARNING |  load_from_json | soldier list is empty! | 16
+2026-06-03 11:59:44,399 | WARNING |  find_soldier_by_id | soldier not found! | 24
+2026-06-03 12:04:45,689 | INFO |  add_new_soldier | login for add new soldier, id: 213292980 | 37
+2026-06-03 12:04:45,689 | WARNING |  load_from_json | soldier list is empty! | 16
+2026-06-03 12:04:45,690 | INFO |  save_to_json | soldier list saved to file seccessfuly! | 25
+2026-06-03 12:06:18,390 | INFO |  add_new_soldier | login for add new soldier, id: 241635285 | 37
+2026-06-03 12:06:18,390 | INFO |  load_from_json | soldier list loaded from file seccessfuly! | 18
+2026-06-03 12:06:18,390 | INFO |  save_to_json | soldier list saved to file seccessfuly! | 25
+2026-06-03 12:07:18,221 | INFO |  add_new_soldier | login for add new soldier, id: 352765142 | 37
+2026-06-03 12:07:18,221 | INFO |  load_from_json | soldier list loaded from file seccessfuly! | 18
+2026-06-03 12:07:18,222 | INFO |  save_to_json | soldier list saved to file seccessfuly! | 25
